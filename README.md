@@ -3,7 +3,7 @@
 Primeiro projeto da minha Especialização em Visão Computacional (Sigmoidal), executado em 22/12/2026.
 O objetivo: recortar uma pessoa de um vídeo e colocá-la sobre outro cenário, de duas formas — pela cor (chroma key clássico) e por um modelo treinado (Robust Video Matting), que dispensa o fundo verde.
 
-![Resultado do chroma key: pessoa recortada sobre o cenário de praia](resultado-chroma-key.png)
+![Resultado do chroma key: pessoa recortada sobre o cenário de praia](Resultado%20do%20chroma%20key%20para%20subir%20no%20GitHub.png)
 
 *Resultado da técnica clássica. Repare no leve halo esverdeado nas bordas, principalmente nas mãos em movimento — é a limitação que a segunda técnica resolve melhor.*
 
